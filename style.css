@@ -1,0 +1,809 @@
+/* =========================================
+   CONFIGURAÇÕES GERAIS
+========================================= */
+
+:root {
+    --cor-primaria: #121e2d;
+    --cor-secundaria: #40b9cf;
+    --cor-fundo: #f5f7fa;
+    --cor-branco: #ffffff;
+    --cor-texto: #263238;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* =========================================
+   CABEÇALHO E MENU
+========================================= */
+
+.cabecalho {
+    background-color: var(--cor-primaria);
+    color: var(--cor-branco);
+    padding: 12px 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.logo {
+    width: 166px;
+    height: auto;
+    color: var(--cor-branco);
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+}
+
+.menu a {
+    color: var(--cor-branco);
+    text-decoration: none;
+    font-size: 14px;
+    padding: 10px 4px;
+}
+
+.menu a:hover {
+    color: var(--cor-secundaria);
+}
+
+
+/* =========================================
+   APRESENTAÇÃO
+========================================= */
+
+.apresentacao {
+    padding: 24px 20px;
+    text-align: center;
+    background-color: var(--cor-branco);
+}
+
+.apresentacao h1 {
+    font-size: clamp(24px, 5.5vw, 38px);
+    color: var(--cor-primaria);
+    line-height: 1.25;
+    text-wrap: balance;
+    max-width: 1100px;
+    margin: 0 auto 16px;
+}
+
+.apresentacao p {
+    font-size: 16px;
+    max-width: 650px;
+    margin: 0 auto 16px;
+    text-wrap: pretty;
+}
+
+.botao {
+    display: inline-block;
+    background-color: var(--cor-primaria);
+    color: var(--cor-branco);
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.botao:hover {
+    background-color: var(--cor-secundaria);
+    color: var(--cor-primaria);
+}
+
+/* =========================================
+   SERVIÇOS
+========================================= */
+
+.servicos {
+    padding: 24px 16px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.servicos h2 {
+    font-size: 24px;
+    color: var(--cor-primaria);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.lista-servicos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 1fr;
+    gap: 12px;
+}
+
+.servico {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--cor-branco);
+    border: 1px solid #e0e5eb;
+    border-radius: 10px;
+    overflow: hidden;
+    text-decoration: none;
+    color: var(--cor-primaria);
+}
+
+.servico img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    background-color: #e5e9ee;
+    font-size: 12px;
+}
+
+.servico-conteudo {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 12px;
+    gap: 10px;
+}
+
+.servico h3 {
+    font-size: 15px;
+    line-height: 1.35;
+    text-wrap: balance;
+}
+
+.ver-detalhes {
+    font-size: 13px;
+    color: #526474;
+    margin-top: auto;
+}
+
+.outros-servicos {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 12px;
+    background-color: var(--cor-branco);
+    border: 1px solid #e0e5eb;
+    border-radius: 10px;
+    padding: 16px;
+    margin-top: 12px;
+    text-decoration: none;
+    color: var(--cor-primaria);
+}
+
+.outros-servicos .capa-outros-servicos {
+    width: 30%;
+    max-width: 240px;
+    flex-shrink: 0;
+}
+
+.outros-servicos .imagem-outros-servicos {
+    display: block;
+    width: 100%;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.outros-servicos h3 {
+    font-size: 16px;
+}
+
+.outros-servicos p {
+    font-size: 13px;
+    color: #526474;
+}
+
+.outros-servicos span {
+    font-size: 20px;
+    margin-left: auto;
+}
+
+/* ==========================================
+   CATÁLOGO DE PRODUTOS E SERVIÇOS
+========================================== */
+
+.catalogo {
+    padding: 32px 16px;
+    background-color: var(--cor-branco);
+}
+
+.catalogo>h2 {
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.catalogo>p {
+    font-size: 15px;
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 24px;
+}
+
+.lista-catalogo {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.categoria {
+    min-width: 0;
+}
+
+.categoria>h3 {
+    font-size: 21px;
+    color: var(--cor-primaria);
+    margin-bottom: 8px;
+}
+
+.categoria>p {
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.tipo-fechadura {
+    margin-top: 24px;
+}
+
+.tipo-fechadura h4 {
+    font-size: 17px;
+    color: var(--cor-primaria);
+    margin-bottom: 12px;
+}
+
+/* Cards dos produtos */
+
+.produto {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.produto img {
+    width: 100%;
+    height: 160px;
+    object-fit: contain;
+    padding: 12px;
+}
+
+.produto-conteudo {
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.produto-conteudo h5 {
+    font-size: 15px;
+    color: var(--cor-primaria);
+    margin-bottom: 12px;
+}
+
+.produto-caracteristicas {
+    list-style: none;
+    padding: 0;
+    font-size: 13px;
+    margin-bottom: 16px;
+}
+
+.produto-caracteristicas li {
+    margin-bottom: 6px;
+}
+
+.produto-valores {
+    font-size: 13px;
+    margin-top: auto;
+    margin-bottom: 12px;
+}
+
+.produto-valores p {
+    margin-bottom: 5px;
+}
+
+.produto-botao {
+    background-color: var(--cor-primaria);
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 10px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+}
+
+.lista-produtos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+/* ========================================
+   JANELA DE DETALHES DO PRODUTO
+======================================== */
+
+.modal-produto {
+    width: 92%;
+    max-width: 500px;
+    max-height: 90vh;
+    margin: auto;
+    padding: 0;
+    border: none;
+    border-radius: 12px;
+    background-color: #ffffff;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+}
+
+/* Bloqueia a rolagem da página enquanto o modal estiver aberto */
+html:has(.modal-produto[open]),
+body:has(.modal-produto[open]) {
+    overflow: hidden;
+}
+
+.modal-produto::backdrop {
+    background-color: rgba(0, 0, 0, 0.65);
+}
+
+.modal-conteudo {
+    position: relative;
+    padding: 20px;
+}
+
+.fechar-modal {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+    background: none;
+    border: none;
+    font-size: 28px;
+    color: var(--cor-primaria);
+    cursor: pointer;
+}
+
+.modal-conteudo h2 {
+    font-size: 22px;
+    color: var(--cor-primaria);
+    padding-right: 30px;
+    margin-bottom: 20px;
+}
+
+/* Galeria de imagens */
+
+.galeria-produto {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.galeria-produto img {
+    width: 100%;
+    min-width: 0;
+    flex: 1;
+    height: 260px;
+    object-fit: contain;
+}
+
+.galeria-seta {
+    background: none;
+    border: none;
+    font-size: 22px;
+    color: var(--cor-primaria);
+    cursor: pointer;
+    padding: 8px;
+}
+
+#contador-imagens {
+    text-align: center;
+    font-size: 13px;
+    color: #666666;
+    margin: 10px 0 20px;
+}
+
+/* Informações técnicas */
+
+.modal-conteudo h3 {
+    font-size: 17px;
+    color: var(--cor-primaria);
+    margin: 20px 0 10px;
+}
+
+#modal-caracteristicas {
+    padding-left: 20px;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+#modal-compatibilidade {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Valores e orçamento */
+
+.modal-valores {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #dddddd;
+    font-size: 15px;
+}
+
+#modal-instalacao {
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+#modal-orcamento {
+    width: 100%;
+    margin-top: 20px;
+    padding: 14px;
+    background-color: var(--cor-primaria);
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* =========================================
+   ADAPTAÇÃO PARA TELAS MAIORES
+========================================= */
+
+@media (min-width: 768px) {
+
+    .cabecalho {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 16px 5%;
+    }
+
+    .menu {
+        gap: 24px;
+    }
+
+    .menu a {
+        font-size: 15px;
+    }
+
+    .apresentacao {
+        padding: 56px 5%;
+    }
+
+    .apresentacao p {
+        font-size: 18px;
+    }
+
+    .servicos {
+        padding: 40px 5%;
+    }
+
+    .lista-servicos {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .servico h3 {
+        font-size: 18px;
+    }
+}
+
+
+
+/* ==========================================
+   DETALHES DOS SERVIÇOS
+========================================== */
+
+.detalhes-servico {
+    background-color: var(--cor-branco);
+    padding: 16px;
+    border-radius: 12px;
+    margin-top: 16px;
+}
+
+.imagem-servico {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    border-radius: 8px;
+    margin: 0 auto 20px;
+}
+
+.detalhes-servico h4 {
+    font-size: 18px;
+    color: var(--cor-primaria);
+    margin-bottom: 12px;
+    margin-top: 20px;
+}
+
+.itens-servico {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 20px;
+}
+
+.itens-servico li {
+    position: relative;
+    padding-left: 22px;
+    margin-bottom: 10px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.itens-servico li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #218838;
+    font-weight: bold;
+}
+
+.tabela-servicos {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.linha-servico {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 10px;
+    border-bottom: 1px solid #e0e0e0;
+    font-size: 14px;
+}
+
+.linha-servico:last-child {
+    border-bottom: none;
+    background-color: #f2f5f7;
+}
+
+.linha-servico strong {
+    color: var(--cor-primaria);
+    white-space: nowrap;
+}
+
+.materiais-inclusos {
+    color: #218838;
+    font-weight: bold;
+    margin-top: 16px;
+    margin-bottom: 12px;
+}
+
+.observacao-servico {
+    font-size: 13px;
+    line-height: 1.5;
+    color: #666666;
+    margin-bottom: 12px;
+}
+
+.botao-orcamento {
+    display: block;
+    background-color: var(--cor-primaria);
+    color: var(--cor-branco);
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 14px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+
+/* =========================================
+   SEÇÃO DE ATENDIMENTO
+========================================= */
+
+.atendimento {
+    background-color: #f3f5f7;
+    padding: 48px 24px;
+    text-align: center;
+}
+
+.atendimento h2 {
+    font-size: 26px;
+    color: #121e2d;
+    margin-bottom: 16px;
+}
+
+.atendimento p {
+    max-width: 600px;
+    margin: 0 auto 16px;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #555;
+}
+
+.botao-whatsapp {
+    display: inline-block;
+    background-color: #128c4a;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 16px 28px;
+    margin-top: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.botao-whatsapp:hover {
+    background-color: #0d713b;
+}
+
+
+/* =========================================
+   RODAPÉ
+========================================= */
+
+.rodape {
+    background-color: #121e2d;
+    color: #ffffff;
+    padding: 32px 24px;
+    text-align: center;
+}
+
+.rodape p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.rodape p:first-child {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 16px;
+}
+
+.rodape p:last-child {
+    color: #c4cdd5;
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+/* ========================================
+   FORMAS DE PAGAMENTO
+======================================== */
+
+.formas-pagamento {
+    max-width: 500px;
+    margin: 32px auto 0;
+    padding-top: 24px;
+    border-top: 1px solid #dce1e6;
+    text-align: center;
+}
+
+.formas-pagamento h3 {
+    font-size: 18px;
+    color: var(--cor-primaria);
+    margin-bottom: 20px;
+}
+
+.opcoes-pagamento {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.opcao-pagamento {
+    flex: 1;
+    max-width: 120px;
+    padding: 12px 8px;
+    background-color: #ffffff;
+    border: 1px solid #e0e5eb;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--cor-primaria);
+}
+
+.formas-pagamento .parcelamento {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--cor-primaria);
+    margin-bottom: 8px;
+}
+
+.formas-pagamento .condicoes-pagamento {
+    font-size: 13px;
+    color: #526474;
+    margin-bottom: 6px;
+}
+
+.formas-pagamento .seguranca-pagamento {
+    font-size: 12px;
+    color: #526474;
+    margin-top: 20px;
+}
+
+/* Ícones das formas de pagamento */
+
+.opcao-pagamento {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.opcao-pagamento svg {
+    width: 32px;
+    height: 32px;
+}
+
+/* ==========================================
+   CATÁLOGO EM PDF
+========================================== */
+
+.catalogo-pdf {
+    background-color: var(--cor-branco);
+    border: 1px solid #e0e5eb;
+    border-radius: 10px;
+    padding: 24px 16px;
+    margin-top: 16px;
+    text-align: center;
+}
+
+.catalogo-pdf h3 {
+    font-size: 18px;
+    color: var(--cor-primaria);
+    margin-bottom: 8px;
+}
+
+.catalogo-pdf p {
+    font-size: 14px;
+    color: #526474;
+    margin-bottom: 16px;
+}
+
+.botoes-pdf {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.botoes-pdf a {
+    background-color: var(--cor-primaria);
+    color: var(--cor-branco);
+    padding: 14px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.botoes-pdf a:hover {
+    background-color: var(--cor-secundaria);
+    color: var(--cor-primaria);
+}

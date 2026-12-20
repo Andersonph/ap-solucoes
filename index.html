@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AP Soluções | Soluções Residenciais</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Cabeçalho -->
+    <header class="cabecalho">
+
+        <div class="identidade">
+            <img src="imagens/logo.png" alt="AP Soluções" class="logo">
+        </div>
+
+        <nav class="menu">
+            <a href="#inicio">Início</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#catalogo">Catálogo</a>
+            <a href="#atendimento">Contato</a>
+        </nav>
+
+    </header>
+
+
+
+    <!-- Apresentação -->
+    <section id="inicio" class="apresentacao">
+
+        <h1>Segurança, tecnologia e cuidado com seu lar.</h1>
+
+        <p>
+            Instalação de fechaduras digitais, olhos mágicos,
+            pintura e soluções residenciais.
+        </p>
+
+        <a href="#servicos" class="botao">
+            Conheça nossos serviços
+        </a>
+
+    </section>
+
+
+    <!-- Serviços -->
+    <section id="servicos" class="servicos">
+
+        <h2>Nossos serviços</h2>
+
+        <div class="lista-servicos">
+
+            <a href="#catalogo-fechaduras" class="servico">
+
+                <img src="imagens/servicos/fechaduras.jpg" alt="Instalação de fechadura digital">
+
+                <div class="servico-conteudo">
+                    <h3>Fechaduras digitais</h3>
+                    <span class="ver-detalhes">Ver detalhes →</span>
+                </div>
+
+            </a>
+
+            <a href="#catalogo-olhos-magicos" class="servico">
+
+                <img src="imagens/servicos/olhos-magicos.jpg" alt="Instalação de olho mágico">
+
+                <div class="servico-conteudo">
+                    <h3>Olhos mágicos</h3>
+                    <span class="ver-detalhes">Ver detalhes →</span>
+                </div>
+
+            </a>
+
+            <a href="#catalogo-pintura-portas" class="servico">
+
+                <img src="imagens/servicos/pintura-portas.jpg" alt="Pintura de porta residencial">
+
+                <div class="servico-conteudo">
+                    <h3>Pintura de portas</h3>
+                    <span class="ver-detalhes">Ver detalhes →</span>
+                </div>
+
+            </a>
+
+            <a href="#catalogo-pintura-teto" class="servico">
+
+                <img src="imagens/servicos/pintura-banheiro.jpg" alt="Pintura de teto de banheiro">
+
+                <div class="servico-conteudo">
+                    <h3>Pintura de teto de banheiro</h3>
+                    <span class="ver-detalhes">Ver detalhes →</span>
+                </div>
+
+            </a>
+
+        </div>
+
+        <a href="#catalogo-outras-instalacoes" class="outros-servicos">
+
+            <picture class="capa-outros-servicos">
+
+                <source media="(max-width: 767px)" srcset="imagens/servicos/capa-outras-instalacoes-mobile.jpg">
+
+                <img src="imagens/servicos/capa-outras-instalacoes.jpg"
+                    alt="Instalações em geral e personalização de paredes" class="imagem-outros-servicos">
+
+            </picture>
+
+            <div>
+                <h3>Outras instalações</h3>
+                <p>Serviços mediante consulta.</p>
+            </div>
+
+            <span>→</span>
+
+        </a>
+
+        <!-- Catálogo em PDF -->
+        <div class="catalogo-pdf">
+
+            <h3>Catálogo completo em PDF</h3>
+
+            <p>Consulte os modelos, serviços e valores.</p>
+
+            <div class="botoes-pdf">
+
+                <a href="documentos/catalogo-ap-solucoes.pdf" target="_blank" rel="noopener">
+                    Visualizar PDF
+                </a>
+
+                <a href="documentos/catalogo-ap-solucoes.pdf" download>
+                    Baixar PDF
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Catálogo -->
+    <section id="catalogo" class="catalogo" hidden>
+
+        <h2>Catálogo de produtos e serviços</h2>
+
+        <p>
+            Conheça os modelos selecionados, compare suas características
+            e consulte os valores e condições de instalação.
+        </p>
+
+        <div class="lista-catalogo">
+
+            <!-- Catálogo de fechaduras digitais -->
+            <article id="catalogo-fechaduras" class="categoria" hidden>
+
+                <h3>Fechaduras digitais</h3>
+
+                <p>
+                    Conheça os modelos selecionados para
+                    aumentar a segurança e a praticidade
+                    do seu apartamento.
+                </p>
+
+                <!-- Fechaduras de sobrepor -->
+                <div class="tipo-fechadura">
+
+                    <h4>Fechaduras de sobrepor</h4>
+
+                    <div id="lista-sobrepor" class="lista-produtos">
+
+
+
+                    </div>
+
+                </div>
+
+                <!-- Fechaduras de embutir -->
+                <div class="tipo-fechadura">
+
+                    <h4>Fechaduras de embutir</h4>
+
+                    <div id="lista-embutir" class="lista-produtos">
+                    </div>
+
+                </div>
+
+            </article>
+
+            <!-- Categoria: Olhos mágicos -->
+            <article id="catalogo-olhos-magicos" class="categoria" hidden>
+
+                <h3>Olhos mágicos</h3>
+
+                <p>
+                    Conheça os modelos convencionais e digitais para
+                    visualizar quem está do lado externo do seu apartamento.
+                </p>
+
+                <div id="lista-olhos-magicos" class="lista-produtos">
+                </div>
+
+            </article>
+            <!-- Pintura de portas -->
+            <article id="catalogo-pintura-portas" class="categoria" hidden>
+
+                <h3>Pintura de portas</h3>
+
+                <p>
+                    Renovação da pintura de portas de madeira, proporcionando
+                    um acabamento uniforme e valorizando a aparência do seu apartamento.
+                </p>
+
+                <div class="detalhes-servico">
+
+                    <img class="imagem-servico" src="imagens/servicos/pintura-portas.jpg"
+                        alt="Pintura de porta residencial">
+
+                    <h4>O serviço contempla:</h4>
+
+                    <ul class="itens-servico">
+                        <li>Proteção do piso e das áreas próximas</li>
+                        <li>Preparação e lixamento da superfície</li>
+                        <li>Correção de pequenas imperfeições superficiais</li>
+                        <li>Aplicação de esmalte Suvinil à base de água</li>
+                        <li>Acabamento branco acetinado</li>
+                        <li>Organização e limpeza após o serviço</li>
+                    </ul>
+
+                    <h4>Valores dos serviços</h4>
+
+                    <div class="tabela-servicos">
+
+                        <div class="linha-servico">
+                            <span>Pintura de uma face</span>
+                            <strong>R$ 170,00</strong>
+                        </div>
+
+                        <div class="linha-servico">
+                            <span>Pintura das duas faces</span>
+                            <strong>R$ 250,00</strong>
+                        </div>
+
+                        <div class="linha-servico">
+                            <span>Batente e guarnições</span>
+                            <strong>R$ 120,00</strong>
+                        </div>
+
+                        <div class="linha-servico">
+                            <span>Pintura completa</span>
+                            <strong>R$ 350,00</strong>
+                        </div>
+
+                    </div>
+
+                    <p class="materiais-inclusos">
+                        ✓ Materiais inclusos
+                    </p>
+
+                    <p class="observacao-servico">
+                        A pintura completa contempla as duas faces da porta,
+                        batente e guarnições.
+                    </p>
+
+                    <p class="observacao-servico">
+                        Serviços sujeitos à avaliação prévia.
+                        Reparos mais complexos serão orçados separadamente.
+                    </p>
+
+                    <a href="#atendimento" class="botao-orcamento" data-servico="Pintura de portas">
+                        Solicitar orçamento
+                    </a>
+
+                </div>
+
+            </article>
+
+            <!-- Pintura de teto de banheiro -->
+
+            <!-- Pintura de teto de banheiro -->
+            <article id="catalogo-pintura-teto" class="categoria" hidden>
+
+                <h3>Pintura de teto de banheiro</h3>
+
+                <p>
+                    Renovação da pintura do teto do banheiro, com tratamento
+                    superficial de mofo e aplicação de tinta especializada,
+                    proporcionando um ambiente mais limpo e bem cuidado.
+                </p>
+
+                <div class="detalhes-servico">
+
+                    <img class="imagem-servico" src="imagens/servicos/pintura-banheiro.jpg"
+                        alt="Pintura de teto de banheiro">
+
+                    <h4>O serviço contempla:</h4>
+
+                    <ul class="itens-servico">
+                        <li>Proteção do piso, louças e demais superfícies</li>
+                        <li>Limpeza e tratamento das áreas afetadas pelo mofo</li>
+                        <li>Remoção de partes soltas da pintura</li>
+                        <li>Preparação e correção de pequenas imperfeições</li>
+                        <li>Aplicação de tinta especializada antimofo</li>
+                        <li>Acabamento na cor branca</li>
+                        <li>Organização e limpeza após o serviço</li>
+                    </ul>
+
+                    <h4>Valor do serviço</h4>
+
+                    <div class="tabela-servicos">
+
+                        <div class="linha-servico">
+                            <span>Pintura de teto de banheiro</span>
+                            <strong>A partir de R$ 300,00</strong>
+                        </div>
+
+                    </div>
+
+                    <p class="materiais-inclusos">
+                        ✓ Materiais inclusos
+                    </p>
+
+                    <p class="observacao-servico">
+                        Serviço sujeito à avaliação prévia das condições do teto.
+                    </p>
+
+                    <p class="observacao-servico">
+                        Problemas de infiltração e vazamentos deverão ser
+                        solucionados antes da pintura. Reparos mais complexos
+                        serão orçados separadamente.
+                    </p>
+
+                    <a href="#atendimento" class="botao-orcamento" data-servico="Pintura de teto de banheiro">
+                        Solicitar orçamento
+                    </a>
+
+                </div>
+
+            </article>
+
+            <!-- Outras instalações -->
+            <!-- Outras instalações -->
+            <article id="catalogo-outras-instalacoes" class="categoria" hidden>
+
+                <h3>Outras instalações</h3>
+
+                <p>
+                    Soluções para facilitar o dia a dia, organizar
+                    e personalizar os ambientes do seu apartamento.
+                </p>
+
+                <!-- Instalações em geral -->
+                <div class="detalhes-servico">
+
+                    <h4>Instalações em geral</h4>
+
+                    <img class="imagem-servico" src="imagens/servicos/outras-instalacoes.jpg"
+                        alt="Instalações residenciais em geral">
+
+                    <h4>Serviços disponíveis:</h4>
+
+                    <ul class="itens-servico">
+                        <li>Instalação de cortinas e persianas</li>
+                        <li>Instalação de prateleiras e nichos</li>
+                        <li>Instalação de suportes para TV</li>
+                        <li>Instalação de quadros e espelhos</li>
+                        <li>Instalação de acessórios residenciais</li>
+                        <li>Demais instalações mediante consulta</li>
+                    </ul>
+
+                    <h4>Valor dos serviços</h4>
+
+                    <div class="tabela-servicos">
+
+                        <div class="linha-servico">
+                            <span>Instalações em geral</span>
+                            <strong>Sob consulta</strong>
+                        </div>
+
+                    </div>
+
+                    <p class="observacao-servico">
+                        Valores definidos conforme o tipo de instalação,
+                        a complexidade e as condições do local.
+                    </p>
+
+                    <a href="#atendimento" class="botao-orcamento" data-servico="Instalações em geral">
+                        Solicitar orçamento
+                    </a>
+
+                </div>
+
+                <!-- Personalização de paredes -->
+                <div class="detalhes-servico">
+
+                    <h4>Personalização de paredes</h4>
+
+                    <img class="imagem-servico" src="imagens/servicos/parede-tijolinhos.jpg"
+                        alt="Parede decorativa com tijolinhos de gesso">
+
+                    <p>
+                        Transforme seu ambiente com a aplicação de
+                        tijolinhos decorativos de gesso, proporcionando
+                        mais estilo, personalidade e aconchego ao seu apartamento.
+                    </p>
+
+                    <h4>O serviço contempla:</h4>
+
+                    <ul class="itens-servico">
+                        <li>Avaliação das condições da parede</li>
+                        <li>Planejamento e preparação da superfície</li>
+                        <li>Aplicação dos tijolinhos de gesso</li>
+                        <li>Recortes e ajustes necessários</li>
+                        <li>Acabamento do revestimento</li>
+                        <li>Organização e limpeza após o serviço</li>
+                    </ul>
+
+                    <h4>Valor do serviço</h4>
+
+                    <div class="tabela-servicos">
+
+                        <div class="linha-servico">
+                            <span>Personalização de paredes</span>
+                            <strong>Sob consulta</strong>
+                        </div>
+
+                    </div>
+
+                    <p class="observacao-servico">
+                        Orçamento elaborado conforme as dimensões da parede,
+                        os materiais necessários e as condições da superfície.
+                    </p>
+
+                    <a href="#atendimento" class="botao-orcamento" data-servico="Personalização de paredes">
+                        Solicitar orçamento
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- Atendimento -->
+    <section id="atendimento" class="atendimento">
+
+        <h2>Solicite seu orçamento</h2>
+
+        <p>
+            Entre em contato para esclarecer dúvidas, solicitar
+            um orçamento ou agendar um serviço.
+        </p>
+
+        <p>
+            Atendimento mediante avaliação prévia e disponibilidade.
+        </p>
+
+        <button type="button" class="botao-whatsapp">
+            Fale pelo WhatsApp
+        </button>
+
+        <!-- Formas de pagamento -->
+        <div class="formas-pagamento">
+
+            <h3>Formas de pagamento</h3>
+
+            <div class="opcoes-pagamento">
+
+                <div class="opcao-pagamento">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                        stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 2 L22 12 L12 22 L2 12 Z" />
+                        <path d="M6 8 L10 12 L6 16" />
+                        <path d="M18 8 L14 12 L18 16" />
+                    </svg>
+                    <span>Pix</span>
+                </div>
+
+                <div class="opcao-pagamento">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                        aria-hidden="true">
+                        <rect x="2" y="4" width="20" height="16" rx="3" />
+                        <path d="M2 9h20" />
+                        <path d="M6 15h4" />
+                    </svg>
+                    <span>Débito</span>
+                </div>
+
+                <div class="opcao-pagamento">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                        aria-hidden="true">
+                        <rect x="2" y="7" width="17" height="14" rx="3" />
+                        <path d="M2 12h17" />
+                        <path d="M6 17h4" />
+                        <path d="M6 3h13a3 3 0 0 1 3 3v10" />
+                    </svg>
+                    <span>Crédito</span>
+                </div>
+
+            </div>
+
+            <p class="parcelamento">
+                Parcele em até 3x no cartão de crédito.
+            </p>
+
+            <p class="condicoes-pagamento">
+                Parcelamento sujeito a acréscimos.
+            </p>
+
+            <p class="condicoes-pagamento">
+                Pagamento após a conclusão do serviço.
+            </p>
+
+            <p class="seguranca-pagamento">
+                Pagamentos com cartão processados pelo Mercado Pago.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="rodape">
+
+        <p>AP Soluções — Soluções Residenciais</p>
+
+        <p>Anderson | Morador do apartamento 31</p>
+
+        <p>Segurança, tecnologia e cuidado com seu lar.</p>
+
+    </footer>
+
+    <!-- Janela de detalhes do produto -->
+    <dialog id="modal-produto" class="modal-produto">
+
+        <div class="modal-conteudo">
+
+            <button type="button" id="fechar-modal" class="fechar-modal">
+                ×
+            </button>
+
+            <!-- Nome do produto -->
+            <h2 id="modal-nome"></h2>
+
+            <!-- Galeria de imagens -->
+            <div class="galeria-produto">
+
+                <button type="button" id="imagem-anterior" class="galeria-seta">
+                    ❮
+                </button>
+
+                <img id="modal-imagem" alt="Imagem do produto">
+
+                <button type="button" id="proxima-imagem" class="galeria-seta">
+                    ❯
+                </button>
+
+            </div>
+
+            <p id="contador-imagens"></p>
+
+            <!-- Características técnicas -->
+            <h3>Características técnicas</h3>
+
+            <ul id="modal-caracteristicas"></ul>
+
+            <!-- Compatibilidade -->
+            <h3>Compatibilidade</h3>
+
+            <p id="modal-compatibilidade"></p>
+
+            <!-- Valores -->
+            <div class="modal-valores">
+
+                <p id="modal-preco-produto"></p>
+
+                <p id="modal-instalacao"></p>
+
+            </div>
+
+            <!-- Solicitação de orçamento -->
+            <button type="button" id="modal-orcamento" class="botao-whatsapp">
+                Solicitar orçamento
+            </button>
+
+        </div>
+
+    </dialog>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

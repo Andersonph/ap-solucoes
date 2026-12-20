@@ -1,0 +1,321 @@
+[
+    {
+        "id": "kuanttum-delta-k1001",
+        "marca": "Kuanttum",
+        "modelo": "Delta K1001",
+        "nome": "Kuanttum Delta K1001",
+        "tipo": "embutir",
+        "imagem_principal": "imagens/fechaduras/kuanttum-delta-k1001.jpg",
+        "imagens": [
+            "imagens/fechaduras/kuanttum-delta-k1001.jpg",
+            "imagens/fechaduras/kuanttum-delta-k1001-02.jpg",
+            "imagens/fechaduras/kuanttum-delta-k1001-03.jpg",
+            "imagens/fechaduras/kuanttum-delta-k1001-04.jpg",
+            "imagens/fechaduras/kuanttum-delta-k1001-05.jpg",
+            "imagens/fechaduras/kuanttum-delta-k1001-06.jpg"
+        ],
+        "destaques": [
+            "Biometria digital",
+            "Senha e TAG",
+            "Maçaneta integrada"
+        ],
+        "caracteristicas": [
+            "Instalação de embutir",
+            "Chave mecânica",
+            "Senha numérica",
+            "TAG de proximidade",
+            "Biometria digital",
+            "Travamento automático",
+            "Alerta de bateria fraca",
+            "Alarme de segurança",
+            "Espessura de porta: 30 A 70 mm"
+        ],
+        "compatibilidade": "Instalação mediante avaliação prévia da porta e do reforço interno.",
+        "preco_produto": "Sob consulta",
+        "preco_instalacao": 250
+    },
+    {
+        "id": "kuanttum-delta-pro",
+        "marca": "Kuanttum",
+        "modelo": "Delta Pró",
+        "nome": "Kuanttum Delta Pró",
+        "tipo": "embutir",
+        "imagem_principal": "imagens/fechaduras/kuanttum-delta-pro.jpg",
+        "imagens": [
+            "imagens/fechaduras/kuanttum-delta-pro.jpg",
+            "imagens/fechaduras/kuanttum-delta-pro-02.jpg",
+            "imagens/fechaduras/kuanttum-delta-pro-03.jpg",
+            "imagens/fechaduras/kuanttum-delta-pro-04.jpg",
+            "imagens/fechaduras/kuanttum-delta-pro-05.jpg",
+            "imagens/fechaduras/kuanttum-delta-pro-06.jpg"
+        ],
+        "destaques": [
+            "Biometria digital",
+            "Wi-Fi integrado",
+            "Controle via aplicativo"
+        ],
+        "caracteristicas": [
+            "Instalação de embutir",
+            "Chave mecânica",
+            "Senha numérica",
+            "TAG de proximidade",
+            "Biometria digital",
+            "Travamento automático",
+            "Controle via aplicativo",
+            "Senha temporária",
+            "Alerta de bateria fraca",
+            "Alarme de segurança",
+            "Espessura de porta: 30–70 mm"
+        ],
+        "compatibilidade": "Instalação mediante avaliação prévia da porta e do reforço interno.",
+        "preco_produto": "Sob consulta",
+        "preco_instalacao": 250
+    },
+    {
+        "id": "intelbras-fr101",
+        "marca": "Intelbras",
+        "modelo": "FR 101",
+        "nome": "Intelbras FR 101",
+        "tipo": "sobrepor",
+        "imagem_principal": "imagens/fechaduras/intelbras-fr101.jpg",
+        "imagens": [
+            "imagens/fechaduras/intelbras-fr101.jpg",
+            "imagens/fechaduras/intelbras-fr101-02.jpg",
+            "imagens/fechaduras/intelbras-fr101-03.jpg",
+            "imagens/fechaduras/intelbras-fr101-04.jpg"
+        ],
+        "destaques": [
+            "Senha numérica",
+            "Travamento automático",
+            "Alerta de bateria fraca"
+        ],
+        "caracteristicas": [
+            "Instalação de sobrepor",
+            "Senha numérica",
+            "Travamento automático",
+            "Alerta de bateria fraca",
+            "Alarme de segurança",
+            "Senha camuflada",
+            "Espessura de porta: 25–50 mm",
+            "Alimentação: 4 pilhas alcalinas AA"
+        ],
+        "compatibilidade": "Instalação mediante avaliação prévia da porta e do reforço interno.",
+        "preco_produto": "Sob consulta",
+        "preco_instalacao": 150
+    },
+    {
+        "id": "intelbras-fr10",
+        "marca": "Intelbras",
+        "modelo": "FR 10",
+        "nome": "Intelbras FR 10",
+        "tipo": "sobrepor",
+        "imagem_principal": "imagens/fechaduras/intelbras-fr10.jpg",
+        "imagens": [
+            "imagens/fechaduras/intelbras-fr10.jpg",
+            "imagens/fechaduras/intelbras-fr10-02.jpg",
+            "imagens/fechaduras/intelbras-fr10-03.jpg",
+            "imagens/fechaduras/intelbras-fr10-04.jpg"
+        ],
+        "destaques": [
+            "Senha numérica",
+            "Senha de visitante",
+            "Travamento automático"
+        ],
+        "caracteristicas": [
+            "Instalação de sobrepor",
+            "Senha numérica",
+            "Travamento automático",
+            "Senha temporária",
+            "Alerta de bateria fraca",
+            "Alarme de segurança",
+            "Senha camuflada",
+            "Espessura de porta: 25–50 mm",
+            "Alimentação: 4 pilhas alcalinas AA"
+        ],
+        "compatibilidade": "Instalação mediante avaliação prévia da porta e do reforço interno.",
+        "preco_produto": "Sob consulta",
+        "preco_instalacao": 150
+    },
+    {
+        "id": "papaiz-sl140",
+        "marca": "Papaiz",
+        "modelo": "SL140",
+        "nome": "Papaiz SL140",
+        "tipo": "sobrepor",
+        "imagem_principal": "imagens/fechaduras/papaiz-sl140.jpg",
+        "imagens": [
+            "imagens/fechaduras/papaiz-sl140.jpg",
+            "imagens/fechaduras/papaiz-sl140-02.jpg",
+            "imagens/fechaduras/papaiz-sl140-03.jpg",
+            "imagens/fechaduras/papaiz-sl140-04.jpg"
+        ],
+        "destaques": [
+            "Senha numérica",
+            "Até 200 senhas",
+            "Senha camuflada"
+        ],
+        "caracteristicas": [
+            "Instalação de sobrepor",
+            "Senha numérica",
+            "Travamento automático",
+            "Alerta de bateria fraca",
+            "Alarme de segurança",
+            "Senha camuflada",
+            "Espessura de porta: 30–50 mm",
+            "Alimentação: 4 pilhas alcalinas AA"
+        ],
+        "compatibilidade": "Instalação mediante avaliação prévia da porta e do reforço interno.",
+        "preco_produto": "Sob consulta",
+        "preco_instalacao": 150
+    },
+    {
+        "id": "positivo-wifi-sobrepor",
+        "marca": "Positivo",
+        "modelo": "Smart Fechadura Wi-Fi de Sobrepor",
+        "nome": "Positivo Smart Fechadura Wi-Fi de Sobrepor",
+        "tipo": "sobrepor",
+        "imagem_principal": "imagens/fechaduras/positivo-wifi-sobrepor.jpg",
+        "imagens": [
+            "imagens/fechaduras/positivo-wifi-sobrepor.jpg",
+            "imagens/fechaduras/positivo-wifi-sobrepor-02.jpg",
+            "imagens/fechaduras/positivo-wifi-sobrepor-03.jpg",
+            "imagens/fechaduras/positivo-wifi-sobrepor-04.jpg",
+            "imagens/fechaduras/positivo-wifi-sobrepor-05.jpg"
+        ],
+        "destaques": [
+            "Biometria digital",
+            "Wi-Fi integrado",
+            "Senha e TAG"
+        ],
+        "caracteristicas": [
+            "Instalação de sobrepor",
+            "Chave mecânica",
+            "Senha numérica",
+            "TAG de proximidade",
+            "Biometria digital",
+            "Travamento automático",
+            "Controle via aplicativo",
+            "Senha temporária",
+            "Alarme de segurança",
+            "Senha camuflada",
+            "Espessura de porta: 35–50 mm",
+            "Alimentação: 4 pilhas AA"
+        ],
+        "compatibilidade": "Instalação mediante avaliação prévia da porta e do reforço interno.",
+        "preco_produto": "Sob consulta",
+        "preco_instalacao": 150
+    },
+    {
+        "id": "intelbras-mfr2020v",
+        "marca": "Intelbras",
+        "modelo": "MFR 2020 V",
+        "nome": "Intelbras MFR 2020 V",
+        "tipo": "sobrepor",
+        "imagem_principal": "imagens/fechaduras/intelbras-mfr2020v.jpg",
+        "imagens": [
+            "imagens/fechaduras/intelbras-mfr2020v.jpg",
+            "imagens/fechaduras/intelbras-mfr2020v-02.jpg",
+            "imagens/fechaduras/intelbras-mfr2020v-03.jpg",
+            "imagens/fechaduras/intelbras-mfr2020v-04.jpg"
+        ],
+        "destaques": [
+            "Biometria digital",
+            "Senha e TAG",
+            "Aplicativo via hub opcional"
+        ],
+        "caracteristicas": [
+            "Instalação de sobrepor",
+            "Senha numérica",
+            "TAG de proximidade",
+            "Biometria digital",
+            "Travamento automático",
+            "Controle via aplicativo (hub vendido separadamente)",
+            "Senha temporária",
+            "Alerta de bateria fraca",
+            "Alarme de segurança",
+            "Senha camuflada",
+            "Espessura de porta: 25–70 mm",
+            "Alimentação: 4 pilhas alcalinas AA"
+        ],
+        "compatibilidade": "Instalação mediante avaliação prévia da porta e do reforço interno.",
+        "preco_produto": "Sob consulta",
+        "preco_instalacao": 150
+    },
+    {
+        "id": "intelbras-mfr3001v",
+        "marca": "Intelbras",
+        "modelo": "MFR 3001 V",
+        "nome": "Intelbras MFR 3001 V",
+        "tipo": "embutir",
+        "imagem_principal": "imagens/fechaduras/intelbras-mfr3001v.jpg",
+        "imagens": [
+            "imagens/fechaduras/intelbras-mfr3001v.jpg",
+            "imagens/fechaduras/intelbras-mfr3001v-02.jpg",
+            "imagens/fechaduras/intelbras-mfr3001v-03.jpg",
+            "imagens/fechaduras/intelbras-mfr3001v-04.jpg",
+            "imagens/fechaduras/intelbras-mfr3001v-05.jpg"
+        ],
+        "destaques": [
+            "Biometria digital",
+            "Senha numérica",
+            "Aplicativo via hub opcional"
+        ],
+        "caracteristicas": [
+            "Instalação de embutir",
+            "Senha numérica",
+            "Biometria digital",
+            "Travamento automático",
+            "Controle via aplicativo (hub vendido separadamente)",
+            "Senha temporária",
+            "Alerta de bateria fraca",
+            "Alarme de segurança",
+            "Senha camuflada",
+            "Espessura de porta: 30–60 mm",
+            "Sem maçaneta integrada",
+            "Alimentação: 4 pilhas alcalinas AA"
+        ],
+        "compatibilidade": "Instalação mediante avaliação prévia da porta e do reforço interno.",
+        "preco_produto": "Sob consulta",
+        "preco_instalacao": 250
+    },
+    {
+        "id": "positivo-wifi-embutir",
+        "marca": "Positivo",
+        "modelo": "Smart Fechadura Wi-Fi de Embutir",
+        "nome": "Positivo Smart Fechadura Wi-Fi de Embutir",
+        "tipo": "embutir",
+        "imagem_principal": "imagens/fechaduras/positivo-wifi-embutir.jpg",
+        "imagens": [
+            "imagens/fechaduras/positivo-wifi-embutir.jpg",
+            "imagens/fechaduras/positivo-wifi-embutir-02.jpg",
+            "imagens/fechaduras/positivo-wifi-embutir-03.jpg",
+            "imagens/fechaduras/positivo-wifi-embutir-04.jpg",
+            "imagens/fechaduras/positivo-wifi-embutir-05.jpg",
+            "imagens/fechaduras/positivo-wifi-embutir-06.jpg",
+            "imagens/fechaduras/positivo-wifi-embutir-07.jpg",
+            "imagens/fechaduras/positivo-wifi-embutir-08.jpg",
+            "imagens/fechaduras/positivo-wifi-embutir-09.jpg"
+        ],
+        "destaques": [
+            "Biometria digital",
+            "Wi-Fi integrado",
+            "Senha e TAG"
+        ],
+        "caracteristicas": [
+            "Instalação de embutir",
+            "Chave mecânica",
+            "Senha numérica",
+            "TAG de proximidade",
+            "Biometria digital",
+            "Travamento automático",
+            "Controle via aplicativo",
+            "Senha temporária",
+            "Alarme de segurança",
+            "Espessura de porta: 35–50 mm",
+            "Alimentação: 4 pilhas AA"
+        ],
+        "compatibilidade": "Instalação mediante avaliação prévia da porta e do reforço interno.",
+        "preco_produto": "Sob consulta",
+        "preco_instalacao": 250
+    }
+]

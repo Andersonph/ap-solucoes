@@ -1,0 +1,64 @@
+[
+    {
+        "id": "convencional-cromado",
+        "modelo": "Convencional Cromado",
+        "nome": "Olho Mágico Convencional 200°",
+        "tipo": "convencional",
+        "imagem_principal": "imagens/olhos-magicos/convencional-cromado.jpg",
+        "imagens": [
+            "imagens/olhos-magicos/convencional-cromado.jpg",
+            "imagens/olhos-magicos/convencional-cromado-02.jpg",
+            "imagens/olhos-magicos/convencional-cromado-03.jpg",
+            "imagens/olhos-magicos/convencional-cromado-04.jpg"
+        ],
+        "destaques": [
+            "Campo de visão de 200°",
+            "Acabamento cromado",
+            "Dispensa pilhas e baterias"
+        ],
+        "caracteristicas": [
+            "Visualização óptica convencional",
+            "Campo de visão de 200°",
+            "Composição metálica",
+            "Acabamento cromado",
+            "Diâmetro da lente: 23 mm",
+            "Espessura de porta: 35–50 mm",
+            "Funcionamento sem energia elétrica",
+            "Não necessita de internet"
+        ],
+        "compatibilidade": "Instalação mediante avaliação prévia da porta.",
+        "preco_produto": "Incluso",
+        "preco_instalacao": 90.00,
+        "material_incluso": true
+    },
+    {
+        "id": "yale-real-view",
+        "modelo": "Real View",
+        "nome": "Olho Mágico Digital Real View",
+        "tipo": "digital",
+        "imagem_principal": "imagens/olhos-magicos/yale-real-view.jpg",
+        "imagens": [
+            "imagens/olhos-magicos/yale-real-view.jpg",
+            "imagens/olhos-magicos/yale-real-view-02.jpg",
+            "imagens/olhos-magicos/yale-real-view-03.jpg",
+            "imagens/olhos-magicos/yale-real-view-04.jpg",
+            "imagens/olhos-magicos/yale-real-view-05.jpg"
+        ],
+        "destaques": [
+            "Tela LCD colorida",
+            "Câmera externa",
+            "Visualização por botão"
+        ],
+        "caracteristicas": [
+            "Visualização digital",
+            "Tela LCD colorida",
+            "Câmera instalada na parte externa da porta",
+            "Acionamento por botão",
+            "Visualização pelo lado interno do apartamento",
+            "Acabamento preto e cromado"
+        ],
+        "compatibilidade": "Instalação mediante avaliação prévia da porta.",
+        "preco_produto": "Sob consulta",
+        "preco_instalacao": 90.00
+    }
+]
